@@ -15,7 +15,7 @@ The list of technologies we will use to build the application are as follows:
 
 This is my Package distribution
 
-![Package Distribution](PackageImg)
+![Package Distribution](https://cdn.discordapp.com/attachments/770910118673121300/920389344710230056/package.png)
 
 In the **Services** you can find
 - *auth.service.ts*
